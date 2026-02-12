@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|c:\\users\\owner\\onedrive\\documentos\\8vo semestre\\admin base datos\\mongodb\\mongodb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|solutionrelative:mongodb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\mongodb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|solutionrelative:mongodb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|c:\\users\\owner\\onedrive\\documentos\\8vo semestre\\admin base datos\\mongodb\\mongodb\\materialui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|solutionrelative:mongodb\\materialui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|c:\\users\\owner\\onedrive\\documentos\\8vo semestre\\admin base datos\\mongodb\\mongodb\\referenciaaduanal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|solutionrelative:mongodb\\referenciaaduanal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|c:\\users\\owner\\onedrive\\documentos\\8vo semestre\\admin base datos\\mongodb\\mongodb\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|solutionrelative:mongodb\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|c:\\users\\owner\\onedrive\\documentos\\8vo semestre\\admin base datos\\mongodb\\mongodb\\referenciarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F2998B-F565-468A-8CC2-F91490617F0C}|MongoDB\\MongoDB.csproj|solutionrelative:mongodb\\referenciarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\Form1.cs",
+              "RelativeDocumentMoniker": "MongoDB\\Form1.cs",
+              "ToolTip": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\Form1.cs",
+              "RelativeToolTip": "MongoDB\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T03:47:34.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReferenciaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\ReferenciaRepository.cs",
+              "RelativeDocumentMoniker": "MongoDB\\ReferenciaRepository.cs",
+              "ToolTip": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\ReferenciaRepository.cs",
+              "RelativeToolTip": "MongoDB\\ReferenciaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T04:39:10.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MongoDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\MongoDBContext.cs",
+              "RelativeDocumentMoniker": "MongoDB\\MongoDBContext.cs",
+              "ToolTip": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\MongoDBContext.cs",
+              "RelativeToolTip": "MongoDB\\MongoDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T04:37:56.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReferenciaAduanal.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\ReferenciaAduanal.cs",
+              "RelativeDocumentMoniker": "MongoDB\\ReferenciaAduanal.cs",
+              "ToolTip": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\ReferenciaAduanal.cs",
+              "RelativeToolTip": "MongoDB\\ReferenciaAduanal.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T04:34:49.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MaterialUI.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\MaterialUI.cs",
+              "RelativeDocumentMoniker": "MongoDB\\MaterialUI.cs",
+              "ToolTip": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\MaterialUI.cs",
+              "RelativeToolTip": "MongoDB\\MaterialUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T03:41:58.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\Form1.cs",
+              "RelativeDocumentMoniker": "MongoDB\\Form1.cs",
+              "ToolTip": "C:\\Users\\Owner\\OneDrive\\Documentos\\8vo Semestre\\ADMIN BASE DATOS\\MongoDB\\MongoDB\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MongoDB\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T03:29:11.085Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
